@@ -4,16 +4,16 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Kier Harvey Marquez | IT Student, Cybersecurity Major</title>
-  <meta name="description" content="Portfolio of Kier Harvey Marquez, BSIT student majoring in Cybersecurity, seeking an OJT/Internship.">
-  <!-- Font: Inter (falls back to system sans-serif if offline) -->
+  <meta name="description" content="Portfolio of Kier Harvey Marquez, BSIT student majoring in Cybersecurity with OJT experience in technical support and networking.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<!-- ============ NAVBAR ============ -->
+<!-- NAVBAR -->
 <header class="nav">
   <div class="container nav-inner">
     <a href="#home" class="logo">Kier Marquez</a>
@@ -31,104 +31,167 @@
 </header>
 
 <main>
-<!-- ============ 1. HERO ============ -->
+<!-- HERO (bento grid: intro tile, photo tile, code tile) -->
 <section id="home" class="hero">
-  <div class="container">
-    <h1>Kier Harvey Marquez</h1>
-    <p class="title">IT Student | Cybersecurity Major</p>
-    <p class="intro">Graduating IT student looking for an OJT/Internship to gain hands-on experience and keep growing my skills.</p>
-    <div class="btns">
-      <a class="btn primary" href="#contact">Contact Me</a>
-      <!-- TODO: Put your resume PDF in the assets folder and name it Resume.pdf (or change the path below) -->
-      <a class="btn" href="assets/Resume.pdf" download>Download Resume</a>
+  <div class="container bento">
+    <div class="tile hero-main">
+      <p class="eyebrow pill">Candelaria, Quezon Province, Philippines</p>
+      <h1>Kier Harvey Marquez</h1>
+      <p class="title">IT Student | Cybersecurity Major</p>
+      <p class="intro">Cybersecurity student with hands-on OJT experience in technical support, network configuration, and IT asset inventory.</p>
+      <div class="btns">
+        <a class="btn primary" href="#contact">Contact Me</a>
+        <!-- TODO: Replace assets/Resume.pdf with your UPDATED resume (same filename) -->
+        <a class="btn" href="assets/Resume.pdf" download>Download Resume</a>
+      </div>
+    </div>
+    <div class="photo has-img"><img src="assets/photo.jpg" alt="Photo of Kier Harvey Marquez"></div>
+    <div class="tile code">
+      <div class="code-bar"><i></i><i></i><i></i><span>profile.js</span></div>
+<pre><code><span class="k">const</span> kier = {
+  role: <span class="s">"IT Student | Cybersecurity Major"</span>,
+  school: <span class="s">"Mapúa Malayan Colleges Laguna"</span>,
+  graduating: <span class="s">2027</span>,
+  location: <span class="s">"Candelaria, Quezon"</span>,
+  languages: [<span class="s">"Tagalog"</span>, <span class="s">"English"</span>],
+};</code></pre>
     </div>
   </div>
 </section>
 
-<!-- ============ 2. ABOUT ============ -->
+<!-- ABOUT -->
 <section id="about" class="section">
-  <div class="container about reveal">
-    <!-- TODO: Replace this box with your photo: <img src="assets/photo.jpg" alt="Photo of Kier Harvey Marquez"> -->
-    <div class="photo" role="img" aria-label="Photo placeholder">Your photo here</div>
-    <div>
-      <h2>About Me</h2>
-      <p>I'm Kier Harvey Marquez, 22, a 4th-year Bachelor of Science in Information Technology student majoring in Cybersecurity at Mapúa Malayan Colleges Laguna. I live in Candelaria, Quezon Province, Philippines.</p>
-      <p>I'm looking for an OJT/Internship opportunity to gain hands-on experience, and I'm open to future employment with the company after graduation.</p>
-      <p>I'm adaptable, easy to work with, and a good communicator. I work well under pressure, manage my time well, and I'm always willing to learn.</p>
+  <div class="container reveal">
+    <p class="eyebrow">01 · About</p>
+    <h2>About Me</h2>
+    <div class="about">
+      <div>
+        <p>I'm a 4th-year Bachelor of Science in Information Technology student majoring in Cybersecurity at Mapúa Malayan Colleges Laguna, expected to graduate in 2027.</p>
+        <p>I have hands-on experience in technical support, network configuration, IT asset inventory, and ticketing operations. I'm adaptable, easy to work with, and a good communicator who works well under pressure, manages time well, and is always willing to learn.</p>
+      </div>
       <ul class="facts">
-        <li><strong>Award:</strong> Consistent Dean's Lister</li>
-        <li><strong>Languages:</strong> Tagalog, English</li>
+        <li><span>Education</span>BSIT, Cybersecurity</li>
+        <li><span>Award</span>Consistent Dean's Lister</li>
+        <li><span>Languages</span>Tagalog, English</li>
       </ul>
     </div>
   </div>
 </section>
 
-<!-- ============ 3. SKILLS ============ -->
+<!-- SKILLS -->
 <section id="skills" class="section alt">
   <div class="container reveal">
+    <p class="eyebrow">02 · Skills</p>
     <h2>Skills</h2>
     <div class="groups">
-      <div><h3>Programming</h3><ul class="chips"><li>Python</li><li>JavaScript</li><li>PHP</li><li>C#</li></ul></div>
-      <div><h3>Database</h3><ul class="chips"><li>MySQL</li></ul></div>
-      <div><h3>Web Development</h3><ul class="chips"><li>HTML</li><li>CSS</li><li>ASP.NET</li></ul></div>
-      <div><h3>Server / Environment</h3><ul class="chips"><li>Apache</li><li>XAMPP</li></ul></div>
-      <div><h3>Tools</h3><ul class="chips"><li>Visual Studio</li><li>Android Studio</li><li>Figma</li><li>Cisco Packet Tracer</li><li>Microsoft Office</li></ul></div>
+      <div class="card"><h3>IT &amp; Networking</h3><ul class="chips"><li>Technical Support</li><li>Ticketing Systems</li><li>Network Configuration</li><li>IT Asset Inventory</li><li>Cisco Packet Tracer</li></ul></div>
+      <div class="card"><h3>Programming &amp; Web</h3><ul class="chips"><li>Python</li><li>JavaScript</li><li>PHP</li><li>C#</li><li>HTML</li><li>CSS</li><li>ASP.NET</li><li>MySQL</li><li>Apache</li><li>XAMPP</li></ul></div>
+      <div class="card"><h3>Tools &amp; Software</h3><ul class="chips"><li>Visual Studio</li><li>Android Studio</li><li>Figma</li><li>Microsoft Office</li></ul></div>
     </div>
   </div>
 </section>
 
-<!-- ============ 4. EXPERIENCE ============ -->
+<!-- EXPERIENCE -->
 <section id="experience" class="section">
   <div class="container reveal">
+    <p class="eyebrow">03 · Experience</p>
     <h2>Experience</h2>
     <ol class="timeline">
       <li>
-        <h3>Quality Assurance OJT</h3>
-        <p class="meta">Sunripe Coconut Company, Candelaria, Quezon</p>
+        <h3>Tech Support &amp; Networking (OJT / Intern)</h3>
+        <p class="meta">Datamatics</p>
         <ul>
-          <li>Assisted the QA team in checking and monitoring product quality</li>
-          <li>Inspected products and materials based on company standards</li>
-          <li>Recorded and organized quality-related information and documents</li>
-          <li>Followed workplace and quality control procedures</li>
+          <li>Handled and tracked IT support requests through the ticketing system, ensuring timely resolution and proper escalation of technical issues</li>
+          <li>Assisted in configuring, testing, and troubleshooting network devices and connectivity to maintain stable daily operations</li>
+          <li>Provided hands-on technical support to end-users for hardware, software, and workstation concerns</li>
+          <li>Conducted regular IT equipment and asset inventory, updating records for hardware deployment, tracking, and maintenance</li>
         </ul>
       </li>
       <li>
-        <h3>Summer Job: Office Staff</h3>
-        <p class="meta">Municipal Mayor's Office, Candelaria, Quezon</p>
+        <h3>Quality Assurance OJT</h3>
+        <p class="meta">Sunripe Coconut Company · Candelaria, Quezon Province</p>
         <ul>
-          <li>Helped with daily office tasks, including encoding and organizing documents</li>
-          <li>Checked requirements submitted by financial assistance applicants</li>
-          <li>Adapted to new tasks while learning office procedures</li>
+          <li>Assisted the QA team in checking and monitoring product quality according to company standards and procedures</li>
+          <li>Inspected products and materials and maintained organized quality-related records and documentation</li>
+          <li>Collaborated with operations staff to execute daily quality control procedures accurately</li>
+        </ul>
+      </li>
+      <li>
+        <h3>Office Staff (Summer Job)</h3>
+        <p class="meta">Municipal Mayor's Office · Candelaria, Quezon Province</p>
+        <ul>
+          <li>Performed daily administrative operations including data encoding, document verification, and records management</li>
+          <li>Reviewed and validated applicant requirements for financial assistance programs while ensuring accuracy and timely completion</li>
         </ul>
       </li>
     </ol>
   </div>
 </section>
 
-<!-- ============ 5. PROJECTS ============ -->
+<!-- PROJECTS -->
 <section id="projects" class="section alt">
   <div class="container reveal">
+    <p class="eyebrow">04 · Projects</p>
     <h2>Projects</h2>
-    <article class="card project">
-      <!-- TODO: Replace with a screenshot: <img src="assets/kinsyc.png" alt="KinSyc app screenshot"> -->
-      <div class="shot" role="img" aria-label="Screenshot placeholder">Screenshot placeholder</div>
-      <div>
-        <h3>KinSyc: Privacy-Centric Family Coordination App</h3>
-        <p class="meta">Capstone Project</p>
-        <p>A family coordination app built with privacy at its core, helping family members stay organized and in sync while keeping their personal information protected.</p>
-        <div class="btns">
-          <!-- TODO: Replace # with your GitHub repo and demo links -->
-          <a class="btn small" href="#" aria-disabled="true">GitHub (add link)</a>
-          <a class="btn small" href="#" aria-disabled="true">Live Demo (add link)</a>
+    <div class="projects">
+
+      <!-- Project 1: KinSync (hover/tap to flip: banner in front, details at the back) -->
+      <div class="flip" tabindex="0" role="group" aria-label="KinSync project">
+        <div class="flip-inner">
+          <div class="face front project">
+            <img class="cover-img" src="assets/kinsync-cover.jpeg" alt="KinSync: Your household, in sync. A family coordination app with chores, schedules, bills and lists, and documents, shown on three phone screens">
+            <p class="tag">Capstone Project</p>
+            <h3>KinSync: Privacy-Centric Family Coordination App</h3>
+            <p class="hint"><span class="hover-only">↻ Hover to see details</span><span class="touch-only">↻ Tap to see details</span></p>
+          </div>
+          <div class="face back project">
+            <p class="tag">Capstone Project</p>
+            <h3>KinSync: Privacy-Centric Family Coordination App</h3>
+            <p>A family coordination mobile app for shared chores, schedules, lists, notes, bills, and documents, built with security and privacy at its core.</p>
+            <!-- TODO: Add YOUR role and what you worked on, e.g. <li>...</li> -->
+            <ul class="chips"><li>Flutter</li><li>Firebase</li><li>Firestore</li><li>AES-256</li></ul>
+            <a class="link" href="https://kinsync-capstone.web.app/study/" target="_blank" rel="noopener">Project site ↗</a>
+            <p class="hint touch-only">↻ Tap to flip back</p>
+          </div>
         </div>
       </div>
-    </article>
+
+      <!-- Project 2: Smart Flood Monitor -->
+      <div class="flip" tabindex="0" role="group" aria-label="Smart Flood Monitor project">
+        <div class="flip-inner">
+          <div class="face front project">
+            <img class="cover-img" src="assets/smart-flood-cover.jpeg" alt="Smart Flood Monitor, IoT water level alert, Arduino + Android: a miniature road and bridge prototype with a water sensor, beside a phone showing a flood-risk reading">
+            <p class="tag">IoT Project</p>
+            <h3>Smart Flood Monitor: IoT System</h3>
+            <p class="hint"><span class="hover-only">↻ Hover to see details</span><span class="touch-only">↻ Tap to see details</span></p>
+          </div>
+          <div class="face back project">
+            <p class="tag">IoT Project</p>
+            <h3>Smart Flood Monitor: IoT System</h3>
+            <p>An IoT water-level alert system with an Arduino-based prototype and an Android app for real-time flood monitoring.</p>
+            <ul class="points">
+              <li>Prototype built with Arduino UNO R3, ESP8266 NodeMCU, and a water-depth sensor</li>
+              <li>Android monitoring app using Jetpack Compose and Retrofit for real-time data</li>
+              <li>PHP/MySQL backend for data transmission and storage</li>
+            </ul>
+            <!-- TODO: Add YOUR role (which part did you build?) and a link if you have one -->
+            <ul class="chips"><li>Arduino</li><li>ESP8266</li><li>Jetpack Compose</li><li>PHP/MySQL</li></ul>
+            <p class="hint touch-only">↻ Tap to flip back</p>
+          </div>
+        </div>
+      </div>
+
+      <article class="card project more">
+        <p>More projects coming soon.</p>
+      </article>
+    </div>
   </div>
 </section>
 
-<!-- ============ 6. EDUCATION & CERTIFICATIONS ============ -->
+<!-- EDUCATION & CERTIFICATIONS -->
 <section id="education" class="section">
   <div class="container reveal">
+    <p class="eyebrow">05 · Education</p>
     <h2>Education &amp; Certifications</h2>
     <div class="two">
       <div class="card">
@@ -140,36 +203,34 @@
       <div class="card">
         <h3>Certifications</h3>
         <ul class="plain">
+          <li>CCNA: Introduction to Networks</li>
+          <li>Information Security in Cybersecurity</li>
+          <li>Identity and Access Management</li>
           <li>Cybersecurity Awareness</li>
+          <li>DevOps and Cloud Automation</li>
+          <li>Foundation of Project Management</li>
           <li>Introduction to Blockchain</li>
           <li>Introduction to Machine Learning</li>
-          <li>Identity and Access Management</li>
-          <li>DevOps and Cloud Automation</li>
-          <li>Information Security in Cybersecurity</li>
-          <li>Foundation of Project Management</li>
-          <li>CCNA: Introduction to Network</li>
         </ul>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ============ 7. CONTACT ============ -->
+<!-- CONTACT -->
 <section id="contact" class="section alt">
-  <div class="container reveal center">
-    <h2>Contact</h2>
-    <p>I'm open to OJT/Internship opportunities. Feel free to reach out.</p>
-    <p><a class="btn primary" href="mailto:imkiermarquez@gmail.com">imkiermarquez@gmail.com</a></p>
-    <p class="social">
-      <!-- TODO: Replace # with your real profile URLs -->
-      <a href="#">LinkedIn (add link)</a>
-      <a href="#">GitHub (add link)</a>
-    </p>
+  <div class="container reveal">
+    <p class="eyebrow">06 · Contact</p>
+    <h2>Get in Touch</h2>
+    <div class="contact">
+      <a class="card" href="mailto:imkiermarquez@gmail.com"><span>Email</span>imkiermarquez@gmail.com</a>
+      <a class="card" href="tel:+639994584715"><span>Phone</span>0999 458 4715</a>
+      <a class="card" href="https://www.linkedin.com/in/kier-marquez-18400a442/" target="_blank" rel="noopener"><span>LinkedIn</span>Kier Harvey Marquez</a>
+    </div>
   </div>
 </section>
 </main>
 
-<!-- ============ 8. FOOTER ============ -->
 <footer class="footer">
   <div class="container">&copy; <span id="year">2026</span> Kier Harvey Marquez. All rights reserved.</div>
 </footer>
